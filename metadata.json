@@ -1,0 +1,8 @@
+{
+  "name": "Crown Funk",
+  "description": "A 4-lane rhythm battle game starring the blue crowned cartoon character with synthesized funk tracks, call-and-response charts, and animated poses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
